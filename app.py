@@ -192,7 +192,7 @@ def render_main_filters(prefix, sync_func):
 
 # 2. APP TITLE & REFRESH BUTTON
 t_col1, t_col2 = st.columns([8, 1])
-with t_col1: st.title("Department of Agriculture")
+with t_col1: st.title("Department of Agriculture-Cordillera")
 with t_col2: 
     if st.button("Refresh Data", width="stretch"):
         st.cache_data.clear()
@@ -614,7 +614,7 @@ with table_tab:
         t1_cols = get_existing_cols(filtered_table_df, ['NAME OF CLUSTER', 'NAME OF BIG-BROTHER', 'TOTAL FCA MEMBER', 'YEAR OF ESTABLISHMENT', 'CLUSTER BY COMMODITY', 'STATUS OF MEMORANDUM OF AGREEMENT (MOA)', 'STATUS OF CDP'])
         table1 = filtered_table_df.drop_duplicates(subset=['NAME OF CLUSTER', 'NAME OF BIG-BROTHER'])[t1_cols]
 
-        t2_cols = get_existing_cols(filtered_table_df, ['NAME OF CLUSTER', 'NAME OF FCA MEMBERS', 'Total Members', 'Contact Number', 'PROVINCE', 'MUNICIPALITY', 'BARANGAY', 'Contact Person', 'Status of Profiling'])
+        t2_cols = get_existing_cols(filtered_table_df, ['NAME OF CLUSTER', 'NAME OF FCA MEMBERS', 'Total Members', 'PROVINCE', 'MUNICIPALITY', 'BARANGAY', 'Contact Person', 'Status of Profiling'])
         table2 = filtered_table_df.drop_duplicates(subset=['_FCA_ID'])[t2_cols]
 
         t3_cols = get_existing_cols(filtered_table_df, ['NAME OF CLUSTER', 'NAME OF FCA MEMBERS', 'PROVINCE', 'MUNICIPALITY', 'Total Assets', 'Primary Activity\n(ex.Producer, Processor, Capitalization, Marketing[Buy and Sell], Producer of Meat/Poultry, Consolidator, farm/Agricultural Supply)'])
