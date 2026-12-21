@@ -413,6 +413,7 @@ with dash_tab:
             background-color: #fff;
             overflow: hidden;
             height: 100%;
+            ">
         """,
         unsafe_allow_html=True
     )
