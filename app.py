@@ -418,7 +418,7 @@ with dash_tab:
                 unsafe_allow_html=True,
                 )
                 st.markdown(
-                    chart_header.format(title="STATUS OF FFORIS REGISTRATION"),
+                    chart_header.format(title="FFORIS REGISTRATION"),
                     unsafe_allow_html=True,
                 )
                 fig_fforis = make_chart(
