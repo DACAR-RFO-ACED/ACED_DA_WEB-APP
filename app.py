@@ -421,8 +421,7 @@ with dash_tab:
                     chart_header.format(title="FFORIS REGISTRATION"),
                     unsafe_allow_html=True,
                 )
-                fig_fforis = make_chart(filtered_dash_df),"STATUS OF FFORIS REGISTRATION\n"
-                        "(FOR REVIEW - MLGU / FOR APPROVAL - REGIONAL OFFICE / APPROVED / NOT APPLICABLE / NO SUBMISSION YET)"
+                fig_fforis = make_chart(filtered_dash_df),"STATUS OF FFORIS REGISTRATION\n(FOR REVIEW - MLGU / FOR APPROVAL - REGIONAL OFFICE / APPROVED / NOT APPLICABLE / NO SUBMISSION YET)"
                     ),
                     "_FCA_ID",
                     is_donut=False,
