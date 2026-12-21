@@ -405,11 +405,11 @@ with dash_tab:
                 if fig_reg: st.plotly_chart(fig_reg, width="stretch", key="chart_registration_d")
                 st.markdown('</div>', unsafe_allow_html=True)
             with r3c2:
-                    st.markdown(
+                            st.markdown(
                     '<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">',
                     unsafe_allow_html=True
                 )
-                    st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True),
+                st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True),
                     col_fforis = (
                     'STATUS OF FFORIS REGISTRATION\n'
                     '(FOR REVIEW - MLGU / FOR APPROVAL - REGIONAL OFFICE / '
@@ -423,16 +423,16 @@ with dash_tab:
                     is_donut=True
                 )
                 
-                    if fig_fforis is not None:
+                if fig_fforis is not None:
                         st.plotly_chart(
                         fig_fforis,
                         width="stretch",
                         key="chart_fforis_d"
                     )
-                    else:
+                else:
                         st.info("No FFORIS registration data available.")
                 
-                    st.markdown('</div>', unsafe_allow_html=True)
+                        st.markdown('</div>', unsafe_allow_html=True)
 
             with r3c3:
                 st.markdown('<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">', unsafe_allow_html=True)
