@@ -432,7 +432,7 @@ with dash_tab:
                     else:
                         st.info("No FFORIS registration data available.")
                 
-                        st.markdown('</div>', unsafe_allow_html=True)
+                    st.markdown('</div>', unsafe_allow_html=True)
 
             with r3c3:
                 st.markdown('<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">', unsafe_allow_html=True)
