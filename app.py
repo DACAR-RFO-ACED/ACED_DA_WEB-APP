@@ -439,7 +439,7 @@ with dash_tab:
                         st.plotly_chart(
                             fig_fforis,
                             width="stretch",
-                            key="chart_ffforis_reg_d"
+                            key="chart_ffforis_d"
                         )
                     else:
                         st.info("No FFORIS registration data available.")
