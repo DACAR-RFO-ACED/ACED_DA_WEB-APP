@@ -447,7 +447,7 @@ with dash_tab:
                 
             with r3c4:
                 st.markdown('<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">', unsafe_allow_html=True)
-                st.markdown(chart_header.format(title="CLASSIFICATION CATEGORY"), unsafe_allow_html=True)
+                st.markdown(chart_header.format(title="CLASSIFICATION CATEGORY BASED ON TOTAL ASSETS"), unsafe_allow_html=True)
                 col_class = 'CLUSTER CATEGORY\nClassification based on the Asset: \n1 - Start-up (Less than 500,000)\n2- Micro (500,001 - 3,000,000)\n3 - Small (3,000,001 - 15,000,000)\n4 - Medium (15,000,001 - 100,000,000)\n5 - Large ( more than 100,000,000)'
                 fig_class = make_chart(filtered_dash_df, col_class, '_FCA_ID', is_donut=True)
                 if fig_class: st.plotly_chart(fig_class, width="stretch", key="chart_classification_d")
