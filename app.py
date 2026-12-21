@@ -409,7 +409,7 @@ with dash_tab:
                 st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True)
                 col_fforis = '(STATUS OF FFORIS REGISTRATION\n(FOR REVIEW - MLGUT/FOR APPROVAL- REGIONAL OFFICE/APPROVED/NOT APPLICABLE/NO SUBMISSION YET)'
                 fig_fforis = make_chart(filtered_dash_df, col_fforis, '_FCA_ID', is_donut=True)
-                if fig_fforis: st.plotly_chart(fig_class, width="stretch", key="chart_fforis_d")
+                if fig_fforis: st.plotly_chart(fig_class, width="stretch", key="chart_FFORIS REGISTRATION_d")
                 st.markdown('</div>', unsafe_allow_html=True)
 
             with r3c3:
