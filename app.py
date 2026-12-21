@@ -435,7 +435,7 @@ with dash_tab:
                     st.plotly_chart(
                         fig_fforis,
                         width="stretch",
-                        key="chart_fforis_reg_d",
+                        key="chart_fforis_d",
                     )
                 st.markdown("</div>", unsafe_allow_html=True)
             with r3c3:
