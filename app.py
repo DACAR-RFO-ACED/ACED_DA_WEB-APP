@@ -431,7 +431,7 @@ with dash_tab:
                     "_FCA_ID",
                     is_donut=False,
                 )
-                if fig_fforis is not None:
+                if fig_fforis:
                     st.plotly_chart(
                         fig_fforis,
                         width="stretch",
