@@ -425,8 +425,7 @@ with dash_tab:
                     filtered_dash_df,
                     (
                         "STATUS OF FFORIS REGISTRATION\n"
-                        "(FOR REVIEW - MLGU / FOR APPROVAL - REGIONAL OFFICE / "
-                        "APPROVED / NOT APPLICABLE / NO SUBMISSION YET)"
+                        "(FOR REVIEW - MLGU / FOR APPROVAL - REGIONAL OFFICE / APPROVED / NOT APPLICABLE / NO SUBMISSION YET)"
                     ),
                     "_FCA_ID",
                     is_donut=False,
