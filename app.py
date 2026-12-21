@@ -431,7 +431,8 @@ with dash_tab:
                     "_FCA_ID",
                     is_donut=False,
                 )
-                if fig_fforis: st.plotly_chart(fig_fforis, width="stretch", key="chart_fforis_reg_d",)st.markdown("</div>", unsafe_allow_html=True)
+                if fig_fforis: st.plotly_chart(fig_fforis, width="stretch", key="chart_fforis_reg_d",)
+                st.markdown("</div>", unsafe_allow_html=True)
             with r3c3:
                 st.markdown('<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">', unsafe_allow_html=True)
                 st.markdown(chart_header.format(title="RSBSA REGISTRATION"), unsafe_allow_html=True)
