@@ -441,8 +441,6 @@ with dash_tab:
                             width="stretch",
                             key="chart_fforis_d"
                         )
-                    else:
-                        st.info("No FFORIS registration data available.")
                 
                     st.markdown("</div>", unsafe_allow_html=True)
             with r3c3:
