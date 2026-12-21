@@ -410,10 +410,7 @@ with dash_tab:
                     unsafe_allow_html=True
                 )
                 
-                st.markdown(
-                    chart_header.format(title="FFORIS REGISTRATION"),
-                    unsafe_allow_html=True
-                )
+                st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True)
                 
                 col_fforis = (
                     'STATUS OF FFORIS REGISTRATION\n'
