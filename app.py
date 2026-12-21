@@ -409,7 +409,7 @@ with dash_tab:
                     '<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">',
                     unsafe_allow_html=True
                 )
-                st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True),
+                st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True)
                     col_fforis = (
                     'STATUS OF FFORIS REGISTRATION\n'
                     '(FOR REVIEW - MLGU / FOR APPROVAL - REGIONAL OFFICE / '
