@@ -406,8 +406,8 @@ with dash_tab:
                 st.markdown('</div>', unsafe_allow_html=True)
             with r3c2:
                 st.markdown('<div style="border: 1px solid #ccc; border-radius: 5px; background-color: #fff; overflow: hidden; height: 100%;">',unsafe_allow_html=True)
-                st.markdown'(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True)'
-                col_fforis = '(STATUS OF FFORIS REGISTRATION\nFOR REVIEW - MLGUT/FOR APPROVAL - REGIONAL OFFICE/APPROVED/NOT APPLICABLE/NO SUBMISSION YET)'
+                st.markdown(chart_header.format(title="FFORIS REGISTRATION"), unsafe_allow_html=True)
+                col_fforis ='(STATUS OF FFORIS REGISTRATION\nFOR REVIEW - MLGUT/FOR APPROVAL - REGIONAL OFFICE/APPROVED/NOT APPLICABLE/NO SUBMISSION YET)'
                 fig_fforis = make_chart(filtered_dash_df, col_fforis, '_FCA_ID', is_donut=True)
                 if fig_fforis: st.plotly_chart(fig_fforis, width="stretch", key="chart_FFORIS_d")
                 st.markdown('</div>', unsafe_allow_html=True)
